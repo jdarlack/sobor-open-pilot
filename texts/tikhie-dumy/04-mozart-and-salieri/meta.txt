@@ -1,0 +1,8 @@
+title: Mozart and Salieri
+title_ru: Моцартъ и Сальери
+series: Quiet Thoughts (Тихія думы, 1918)
+author: Sergei Bulgakov
+subtitle: An experimental translation using artificial intelligence
+credit: Translated originally by Claude Opus 5.5, revised by Claude Fable 5.2, and edited by James M. Darlack.
+source: С. Булгаковъ, Тихія думы. Изъ статей 1911–15 гг. Москва: изд. Г. А. Лемана и С. И. Сахарова, 1918, pp. 63–70. First printed in Русская мысль, 1915, no. V, pp. 16–21.
+order: 4

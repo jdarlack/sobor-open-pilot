@@ -1,0 +1,47 @@
+name: Comment or suggestion
+description: Comment on a paragraph or note, or suggest a better reading or rendering.
+labels: ["suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping. The editor reads every comment. If you have a specific new wording, give it below; if you only have a doubt or a question, that is welcome too.
+  - type: input
+    id: paragraph
+    attributes:
+      label: Paragraph or note
+      description: The number in brackets, e.g. td04-r005 or note T3. Filled in for you when you come from the reading page.
+    validations:
+      required: true
+  - type: input
+    id: text
+    attributes:
+      label: File
+      description: Filled in for you when you come from the reading page.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is it about?
+      options:
+        - Translation
+        - Russian transcription
+        - Note
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: Current wording
+      description: Copy the words in question.
+  - type: textarea
+    id: proposed
+    attributes:
+      label: Proposed wording (if any)
+  - type: textarea
+    id: reason
+    attributes:
+      label: Reason
+      description: Why the change is better — the Russian it renders, a source, a parallel passage, a published translation, etc.
+    validations:
+      required: true
